@@ -1,0 +1,7 @@
+{
+  "sip_trunk_id": "ST_AGFJJ3knZZ6u",
+  "sip_call_to": "+91 90000 00000",
+  "room_name": "twilio",
+  "participant_identity": "sip-caller",
+  "participant_name": "Voice Agent"
+}

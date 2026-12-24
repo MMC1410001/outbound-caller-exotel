@@ -1,0 +1,14 @@
+{
+    "type": "service_account",
+    "project_id": "ai-analytics-000000",
+    "private_key_id": "a13dcb1b05a9898841618f7004742e9bcc88a220",
+    "private_key": "REDACTED\n",
+    "client_email": "user@example.com",
+    "client_id": "113267442815310454569",
+    "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+    "token_uri": "https://oauth2.googleapis.com/token",
+    "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+    "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/ai-analytics-service-account%40ai-analytics-000000.iam.gserviceaccount.com",
+    "universe_domain": "googleapis.com"
+  }
+  
